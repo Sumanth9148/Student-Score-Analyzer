@@ -1,0 +1,4 @@
+Number of students: 5
+Average score: 82.40
+Highest score: Anita (94)
+Lowest score: Vidya (68)
