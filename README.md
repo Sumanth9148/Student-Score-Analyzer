@@ -8,3 +8,5 @@ Reads students.csv, calculates:
  
 Run using:
 python analyzer.py
+
+This is the final project submission for EPAM mini project.
